@@ -1,27 +1,28 @@
 plugins {
-    kotlin("jvm") version "2.4.21"
-    application
+  kotlin("jvm") version "2.4.21"
+  application
 }
 
 group = "pl.andrz.dungeon"
+
 version = "0.1.0"
 
 repositories {
-    mavenCentral()
+  mavenCentral()
 }
 
 dependencies {
-    testImplementation(kotlin("test"))
+  testImplementation(kotlin("test"))
 }
 
 kotlin {
-    jvmToolchain(17)
+  jvmToolchain(17)
 }
 
 application {
-    mainClass.set("pl.andrz.dungeon.MainKt")
+  mainClass.set("pl.andrz.dungeon.MainKt")
 }
 
 tasks.test {
-    useJUnitPlatform()
+  useJUnitPlatform()
 }

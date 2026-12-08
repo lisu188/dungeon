@@ -1,2 +1,2 @@
-rootProject.name = "dungeon"
-
+rootProject.name =
+  "dungeon"
